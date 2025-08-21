@@ -86,9 +86,9 @@ function secondLargest(nums) {
 }
 
 //example
-console.log(secondLargest([3, 5, 2, 8, 6])); //output: 6
-console.log(secondLargest([15, 1, 5, 2, 8, 6, 12])); //output: 12
-console.log(secondLargest([4, 4, 4])); // output: -1
+console.log(secondLargest([3, 5, 2, 8, 6])); //Output: 6
+console.log(secondLargest([15, 1, 5, 2, 8, 6, 12])); //Output: 12
+console.log(secondLargest([4, 4, 4])); // Output: -1
 
 //CONTAINS DUPLICATE
 // Steps
@@ -111,7 +111,7 @@ function containsDuplicate(nums) {
 }
 
 // Examples
-console.log(containsDuplicate([1, 2, 3, 1])); // output true
-console.log(containsDuplicate([1, 2, 3, 4])); // output false
-console.log(containsDuplicate([5, 5, 5, 5])); // output true
-console.log(containsDuplicate([])); // output false
+console.log(containsDuplicate([1, 2, 3, 1])); // Output: true
+console.log(containsDuplicate([1, 2, 3, 4])); // Output: false
+console.log(containsDuplicate([5, 5, 5, 5])); // Output: true
+console.log(containsDuplicate([])); // Output: false
